@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Learning Helper Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Settings</h1>
+      <p>Configure AI provider and trusted domains.</p>
+
+      <label for="apiKey">API key</label>
+      <input id="apiKey" type="password" placeholder="sk-..." />
+
+      <label for="apiBaseUrl">API endpoint</label>
+      <input id="apiBaseUrl" type="text" />
+      <p>Use a full endpoint if required by your provider (for example: <code>.../chat/completions</code>).</p>
+
+      <label for="model">Model</label>
+      <input id="model" type="text" />
+
+      <label for="maxResources">Max resources</label>
+      <input id="maxResources" type="number" min="1" max="20" />
+
+      <label for="trustedDomains">Trusted domains (comma separated)</label>
+      <textarea id="trustedDomains" rows="5"></textarea>
+
+      <button id="saveBtn">Save</button>
+      <p id="status"></p>
+    </main>
+
+    <script src="options.js" type="module"></script>
+  </body>
+</html>

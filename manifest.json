@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Learning Helper",
+  "description": "Collect trusted learning resources about the current YouTube video topic in multiple languages.",
+  "version": "0.1.0",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube Learning Helper",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}

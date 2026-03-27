@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Learning Helper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>YouTube Learning Helper</h1>
+        <p>Find trusted resources in English + your selected language.</p>
+      </header>
+
+      <section class="controls">
+        <label for="language">Preferred language</label>
+        <select id="language">
+          <option>Arabic</option>
+          <option>English</option>
+          <option>French</option>
+          <option>Spanish</option>
+          <option>German</option>
+          <option>Turkish</option>
+          <option>Urdu</option>
+          <option>Hindi</option>
+        </select>
+        <button id="collectBtn">Collect Resources</button>
+        <button id="optionsBtn" class="secondary">Open Settings</button>
+      </section>
+
+      <section>
+        <p id="status" class="status"></p>
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
